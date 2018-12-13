@@ -7,3 +7,6 @@ You have to have a valid account with Midea in order to use this library. Local 
 ## Air Conditioning Units
 * Carrier Inverter Hi-Wall 42QHV
 * Omnia Plus Inventor
+
+# Unsupported Devices
+Appliances that can be controlled by the older Nethome app, does not seem to be working. Only devices supported by the Nethome Plus app work.
