@@ -8,5 +8,8 @@ You have to have a valid account with Midea in order to use this library. Local 
 * Carrier Inverter Hi-Wall 42QHV
 * Omnia Plus Inventor
 
+## Dehumidifier
+* EVA II Dehumidifier (Development in progress)
+
 # Unsupported Devices
 Appliances that can be controlled by the older Nethome app, does not seem to be working. Only devices supported by the Nethome Plus app work.
