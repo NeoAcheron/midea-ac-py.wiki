@@ -2,11 +2,11 @@
 
 Below is some python that illustrates how to use this library. You can interact with the appliance by referencing the `midea.device` objects. Just make sure not to reuse the `midea.client` class, the cloud API doesn't support multiple sessions.
 
+Can install the library in your global python reference library by using pip: `pip install midea`
+
 ```python
 from midea.client import client as midea_client
-from midea.device import operational_mode_enum
-from midea.device import fan_speed_enum
-from midea.device import swing_mode_enum
+from midea.device import air_conditioning_device as ac
 
 # The client takes an App_Key, an account email address and a password
 client = midea_client('3742e9e5842d4ad59c2db887e12449f9', 'foo@bar.com', 'account_password')
@@ -38,9 +38,9 @@ for device in devices:
     device.power_state = True
     device.audible_feedback = True
     device.target_temperature = 21
-    device.operational_mode = operational_mode_enum.auto
-    device.fan_speed = fan_speed_enum.Auto
-    device.swing_mode = swing_mode_enum.Off
+    device.operational_mode = ac.operational_mode_enum.auto
+    device.fan_speed = ac.fan_speed_enum.Auto
+    device.swing_mode = ac.swing_mode_enum.Off
     device.eco_mode = False
     device.turbo_mode = False
     # commit the changes with apply()
