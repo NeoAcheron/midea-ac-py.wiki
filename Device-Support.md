@@ -7,6 +7,7 @@ You have to have a valid account with Midea in order to use this library. Local 
 ## Air Conditioning Units
 * Carrier Inverter Hi-Wall 42QHV
 * Omnia Plus Inventor
+* Qlima AC (Some models)
 
 ## Dehumidifier
 * EVA II Dehumidifier (Development in progress)
