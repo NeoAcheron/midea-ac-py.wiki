@@ -30,6 +30,8 @@ custom_updater:
   component_urls:
     - https://raw.githubusercontent.com/NeoAcheron/midea-ac-py/master/custom_components.json
 ```
+Once Home Assistant has been restarted, the component and its dependencies can be installed using the `custom_updater.install` service. To update the component at a later stage, you can call the `custom_updater.check_all` service to check for updates, and then the `custom_updater.update_all` service to update.
+
 This will track the component and its dependencies for new releases and can be updated by calling a service directly from Home Assistant.
 
 ## Install using Pip
